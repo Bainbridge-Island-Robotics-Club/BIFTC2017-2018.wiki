@@ -1,1 +1,16 @@
-TBD
+## I'm Hal
+So, you picked programming. There were about 4 different groups and you set upon this one. Well, I salute you. But thats not why i'm here. You came here because some executive told you to go read the wiki, it will explain what to do (Probably because they are too lazy to explain it themselves)
+
+### **Workflow? Like a river?**
+Workflow is defined as _"The sequence of industrial, administrative, or other processes through which a piece of work passes from initiation to completion"_. We may not reach completion, but its my job to reach initiation. Workflow in our case will be the path from good idea, to moving robot.
+
+### **Github, and Octocat**
+Github is an extension of an old program called _Git_. Git was a VCS(Version Control System) where you could label your changes, pass them on to someone else to check, and then implement the changes. Github is really just a bunch of servers in a dreary office space somewhere that all are holding peoples code. Github is nice because it allows you to put all your code in a place where others can read it, and even suggest changes. Oh, and Octocat is the mascot.
+
+### **Kirk, I need specifics**
+Alright fine. Lets get into the meaty part of setting up your workflow system. I assume you already have Github. If you don't, shame on your programming lead. All of my instructions are gonna be in the command line, GUI is for losers. Open up the Github command line. It should bring you to a terminal in Windows Powershell©®™. 
+
+
+
+
+
